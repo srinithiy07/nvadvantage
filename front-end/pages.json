@@ -1,0 +1,42 @@
+[
+  {
+    "name": "home",
+    "title": "NetValue Advantage — Security. Growth. Stability.",
+    "description": "NetValue Advantage is an independent financial advisory in Aurora, IL, building wealth, retirement, insurance, and estate strategies for families and companies.",
+    "canonical": "https://nvadvantage.com/",
+    "content": "pages/home.html",
+    "output": "index.html"
+  },
+  {
+    "name": "about",
+    "title": "About Us — NetValue Advantage",
+    "description": "Meet Nitin Vishwakarma and learn about NetValue Advantage's mission to deliver financial protection and long-term security for families and businesses.",
+    "canonical": "https://nvadvantage.com/about",
+    "content": "pages/about.html",
+    "output": "about.html"
+  },
+  {
+    "name": "services",
+    "title": "Services & Events — NetValue Advantage",
+    "description": "Explore NetValue Advantage's eight service categories — insurance, retirement, estate, college, travel, business, notary, and financial education — plus upcoming conventions, trainings, and workshops.",
+    "canonical": "https://nvadvantage.com/services",
+    "content": "pages/services.html",
+    "output": "services.html"
+  },
+  {
+    "name": "booking",
+    "title": "Book a Consultation — NetValue Advantage",
+    "description": "Schedule a free consultation with a NetValue Advantage financial advisor.",
+    "canonical": "https://nvadvantage.com/booking",
+    "content": "pages/booking.html",
+    "output": "booking.html"
+  },
+  {
+    "name": "contact",
+    "title": "Contact Us — NetValue Advantage",
+    "description": "Get in touch with NetValue Advantage — call, email, or send a message and an advisor will follow up directly.",
+    "canonical": "https://nvadvantage.com/contact",
+    "content": "pages/contact.html",
+    "output": "contact.html"
+  }
+]

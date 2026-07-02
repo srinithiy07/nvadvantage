@@ -1,0 +1,5 @@
+{
+  "outputDirectory": "front-end",
+  "cleanUrls": true,
+  "trailingSlash": false
+}

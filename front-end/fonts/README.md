@@ -1,0 +1,1 @@
+Reserved for self-hosted webfonts. Pages currently load Playfair Display, Manrope, Inter, and IBM Plex Mono from the Google Fonts CDN (see the `<link>` tags in template.html) — drop font files here and swap in local `@font-face` rules to self-host.
